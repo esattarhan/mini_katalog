@@ -13,7 +13,7 @@ dosyasından okunur, ürün detay sayfası ve sepet simülasyonu içerir.
 Flutter 3.50.3 (Dart 3.14.3)
 
 ## Çalıştırma Adımları
-1. Repoyu klonla: `git clone https://github.com/KULLANICI_ADIN/mini_katalog.git`
+1. Repoyu klonla: `git clone https://github.com/esattarhan/mini_katalog.git`
 2. Klasöre gir: `cd mini_katalog`
 3. Paketleri yükle: `flutter pub get`
 4. Emulator veya cihazı bağla ve çalıştır: `flutter run`
