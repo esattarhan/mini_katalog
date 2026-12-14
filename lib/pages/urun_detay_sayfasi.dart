@@ -7,7 +7,7 @@ class UrunDetaySayfasi extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // ana sayfadan gelen urunu arguments'tan aliyoruz
+    // gelen urun arguments'ta
     final urun = ModalRoute.of(context)!.settings.arguments as Urun;
 
     return Scaffold(

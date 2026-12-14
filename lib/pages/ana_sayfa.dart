@@ -53,7 +53,7 @@ class _AnaSayfaState extends State<AnaSayfa> {
                 icon: const Icon(Icons.shopping_bag_outlined),
                 onPressed: () async {
                   await Navigator.pushNamed(context, '/sepet');
-                  // sepetten geri donunce rozet guncellensin
+                  // geri donunce sepet sayisi guncellensin
                   setState(() {});
                 },
               ),
@@ -144,7 +144,7 @@ class _AnaSayfaState extends State<AnaSayfa> {
   Widget urunKarti(Urun urun) {
     return GestureDetector(
       onTap: () async {
-        // secilen urunu detay sayfasina arguments ile gonderiyoruz
+        // urunu detay sayfasina arguments ile yolluyoruz
         await Navigator.pushNamed(context, '/detay', arguments: urun);
         setState(() {});
       },

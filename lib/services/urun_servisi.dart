@@ -3,7 +3,7 @@ import 'package:flutter/services.dart';
 import '../models/urun.dart';
 
 class UrunServisi {
-  // assets icindeki json dosyasindan urunleri okur
+  // urunleri assets/products.json'dan okuyoruz
   static Future<List<Urun>> urunleriGetir() async {
     final metin = await rootBundle.loadString('assets/products.json');
     final Map<String, dynamic> veri = jsonDecode(metin);

@@ -17,7 +17,7 @@ class Urun {
     required this.resim,
   });
 
-  // json'dan urun nesnesi olusturur
+  // json -> urun
   factory Urun.fromJson(Map<String, dynamic> json) {
     return Urun(
       id: json['id'],
@@ -30,7 +30,7 @@ class Urun {
     );
   }
 
-  // urun nesnesini tekrar json'a cevirir
+  // urun -> json
   Map<String, dynamic> toJson() {
     return {
       'id': id,
